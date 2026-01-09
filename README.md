@@ -116,7 +116,7 @@ Si le professeur accepte votre PR ou modifie le sujet :
 
 Sur la page de votre dépôt GitHub, cliquez sur Sync fork puis Update branch.
 
-En local, récupérez les changements : git pull origin main.
+En local, récupérez les changements : git pull origin main...
 
 ✅ Checklist de validation
 [ ] Mon site est fonctionnel sur https://www.google.com/search?q=http://localhost:8080.
